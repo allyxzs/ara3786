@@ -1,0 +1,10 @@
+name: ara3786
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Ancient Calendars Date Offset Calculator — adds days across ancient calendar cycles from a fixed start day-of-year: end day-of-year, years crossed, total hours and weeks (ARA 3786, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3786:
+    main: src/main.cr
